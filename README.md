@@ -111,6 +111,7 @@ NOTE
 
 - Only main.py is needed to run project
 - Ignore .DS_Store and .gitignore
-- This is Version 1 (only detection, no control)
+- This is Version 1 means main.py file
+-  (only detection, no control)
 
 Author: Gaurav Maddela
